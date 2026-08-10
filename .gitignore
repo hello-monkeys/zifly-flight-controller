@@ -1,6 +1,7 @@
 # Keil MDK generated files and user-specific settings
 **/Objects/
 **/Listings/
+**/List/
 **/Output/
 **/DebugConfig/
 *.uvguix.*
@@ -13,6 +14,7 @@
 *.lnp
 *.map
 *.crf
+*.lst
 JLinkLog.txt
 JLinkSettings.ini
 
@@ -25,6 +27,7 @@ JLinkSettings.ini
 /仿真/px4_ros_ws/px4_msgs/
 /仿真/PX4-Autopilot/
 /仿真/tools/Micro-XRCE-DDS-Agent/
+/仿真/px4_ros_ws/src/my_flight_controller.zip
 
 # Python and editor caches
 __pycache__/

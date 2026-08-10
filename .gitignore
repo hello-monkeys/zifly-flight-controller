@@ -1,0 +1,44 @@
+# Keil MDK generated files and user-specific settings
+**/Objects/
+**/Listings/
+**/Output/
+**/DebugConfig/
+*.uvguix.*
+*.uvoptx
+*.dep
+*.d
+*.o
+*.axf
+*.htm
+*.lnp
+*.map
+*.crf
+JLinkLog.txt
+JLinkSettings.ini
+
+# ROS 2 / colcon outputs
+**/build/
+**/install/
+**/log/
+
+# Third-party projects fetched separately
+/仿真/px4_ros_ws/px4_msgs/
+/仿真/PX4-Autopilot/
+/仿真/tools/Micro-XRCE-DDS-Agent/
+
+# Python and editor caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.idea/
+.vscode/
+
+# Operating-system and CAD temporary files
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+*.bak
+*.tmp
+*:Zone.Identifier
+*Zone.Identifier

@@ -85,6 +85,8 @@ flowchart LR
 ```c
 {0xE1, 0xE2, 0xE3, 0xE4, 0xE5}
 ```
+### 飞控PCB图片
+![ziFly 四轴无人机](PCB/PCB_PCB2_5_2026-08-14.png)
 
 ## 开发环境
 
